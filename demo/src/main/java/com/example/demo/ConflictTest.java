@@ -1,5 +1,6 @@
 package com.example.demo;
 
 public class ConflictTest {
-    String value = "A";
+    String value = "B";
+
 }
