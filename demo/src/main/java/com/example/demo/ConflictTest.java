@@ -1,5 +1,5 @@
 package com.example.demo;
 
 public class ConflictTest {
-    String value = "Merged";
+    String value = "PR Test";
 }
